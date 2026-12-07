@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Beach Hunt – a seaside scavenger hunt</title>
+<meta name="description" content="A first-person beach scavenger hunt for Year 1. Listen, explore and find 20 things at the beach.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="banner">
+    <button id="again" class="round" aria-label="Hear it again">🔊</button>
+    <div id="bannerText">
+      <div id="findLine">Find <span id="word">…</span></div>
+      <div id="hintLine"></div>
+    </div>
+    <button id="hintBtn" class="round" aria-label="Show me a clue">💡</button>
+  </div>
+  <div id="score">⭐ <span id="count">0</span> / 20</div>
+  <div id="toast"></div>
+  <div id="card"><div id="cardStar">⭐</div><div id="cardWord"></div></div>
+  <div id="stick"><div id="knob"></div></div>
+  <div id="help">Drag to look · Arrow keys or the stick to walk · Tap what you find</div>
+</div>
+
+<div id="menu" class="screen">
+  <div class="panel">
+    <h1>Beach Hunt</h1>
+    <p class="sub">Listen, explore and find 20 things at the beach!</p>
+    <ul class="how">
+      <li><b>👂 Listen</b> to what you need to find.</li>
+      <li><b>👀 Look</b> around by dragging the picture.</li>
+      <li><b>🚶 Walk</b> with the arrow keys or the round stick.</li>
+      <li><b>👆 Tap</b> the thing when you see it.</li>
+    </ul>
+    <button id="start" class="big">Start ▶</button>
+  </div>
+</div>
+
+<div id="end" class="screen hidden">
+  <div class="panel">
+    <h1>Hooray!</h1>
+    <p class="sub">You found all 20 beach words.</p>
+    <div id="wordList"></div>
+    <button id="replay" class="big">Play again ↻</button>
+  </div>
+</div>
+
+<div id="confetti"></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
